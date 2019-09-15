@@ -1,4 +1,6 @@
-Welcome to the kayordomo wiki!
+# Kayordomo Wiki #
+
+Welcome to the Kayordomo wiki!
 
 Here you will find all the information and resources related to this small project.
 
@@ -6,5 +8,5 @@ Here you will find all the information and resources related to this small proje
 - How to install Kayordomo on your Kodi machine
 - How to start Kayordomo on booting
 
-# Contact information #
+## Contact information ##
 eloy.garcia.pca@gmail.com
