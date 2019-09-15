@@ -6,7 +6,7 @@ Here you will find all the information and resources related to this small proje
 
 - Prerequisites
 - How to install Kayordomo on your Kodi machine
-- How to start Kayordomo on booting
+- [How to start Kayordomo on booting](https://github.com/egara/kayordomo/wiki/Start-Kayordomo-On-Booting)
 
 ## Contact information ##
 eloy.garcia.pca@gmail.com
