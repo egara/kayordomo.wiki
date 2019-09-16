@@ -26,6 +26,8 @@ WantedBy=multi-user.target
 
 Please, note the you will have to substitute the path **/home/osmc/git/kayordomo/kayordomo/kayordomo.py** with the location of **kayordomo.py** script on your local filesystem.
 
+Also, change the user if you need to. In this case, kayordomo will run on a **OSMC** system (Raspberry Pi 2) and the installation process has been done using **osmc** user.
+
 ## Reload daemons ##
 sudo systemctl daemon-reload
 
