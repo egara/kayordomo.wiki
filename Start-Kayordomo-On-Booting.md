@@ -15,6 +15,7 @@ After=multi-user.target
 Conflicts=getty@tty1.service
 
 [Service]
+User=osmc
 Type=simple
 ExecStart=/usr/bin/python3 /home/osmc/git/kayordomo/kayordomo/kayordomo.py
 StandardInput=tty-force
@@ -24,6 +25,9 @@ WantedBy=multi-user.target
 ```
 
 Please, note the you will have to substitute the path **/home/osmc/git/kayordomo/kayordomo/kayordomo.py** with the location of **kayordomo.py** script on your local filesystem.
+
+## Reload daemons ##
+sudo systemctl daemon-reload
 
 ## Start kayordomo.service ##
 To start the service, just type:
