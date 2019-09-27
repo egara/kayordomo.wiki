@@ -1,4 +1,7 @@
 # Prerequisites #
 In order to have Kayordomo fully working on your system, you need to have all this software installed.
 
-- [Kodi](https://kodi.tv/). In my case, I have Kodi installed in a Raspberry Pi 2 via [OSMC project](https://osmc.tv/)
+- [Kodi](https://kodi.tv/). In my case, I have Kodi installed in a Raspberry Pi 2 via [OSMC project](https://osmc.tv/).
+- [Git](https://git-scm.com/). To clone the repository with all the code needed.
+- [Python](https://www.python.org/) version 3.5 or higher.
+- Now, Kayordomo logs all the information via **systemd**. Because of that, it is necessary to install **python3-dev** and **libsystemd-dev**. Please, note that these are the name of the packages in Debian (actually, in OSMC). Adapt them to the distribution where Kayorodomo is going to be executed.
