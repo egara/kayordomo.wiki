@@ -1,5 +1,5 @@
 # Installation #
-You can install Kayordomo following these instructions:
+Once you have all the needed prerequisites, you can install Kayordomo following these instructions:
 
 1. Clone the repository
 
