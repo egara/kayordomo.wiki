@@ -17,6 +17,7 @@ Conflicts=getty@tty1.service
 [Service]
 User=osmc
 Type=simple
+WorkingDirectory=/home/osmc/git/kayordomo/kayordomo
 ExecStart=/usr/bin/python3 /home/osmc/git/kayordomo/kayordomo/kayordomo.py
 StandardInput=tty-force
 
