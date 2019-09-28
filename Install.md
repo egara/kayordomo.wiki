@@ -8,11 +8,7 @@ Once you have all the needed prerequisites, you can install Kayordomo following 
 
   ```
 
-2. Install all the dependencies needed (all the packages described below are for **Arch Linux**. Please, check for those packages and their names in you correspondant distribution):
-    - Python 3 (python)
-    - Setup Tools for Python 3 (python-setuptools)
-
-3. Install the rest of the dependencies:
+2. Install Kayordomo:
 
   ```
     cd kayordomo
