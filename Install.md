@@ -2,7 +2,8 @@
 You can install Kayordomo following these instructions:
 
 1. Clone the repository
-       git clone https://github.com/egara/kayordomo.git
+
+`git clone https://github.com/egara/kayordomo.git`
 
 2. Install all the dependencies needed (all the packages described below are for **Arch Linux**. Please, check for those packages and their names in you correspondant distribution):
     - Python 3 (python)
