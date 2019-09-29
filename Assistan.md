@@ -1,4 +1,4 @@
-# Link Kayordomo with Google Assistan (or Alexa) #
+# Link Kayordomo with Google Assistant (or Alexa) #
 If you want to tell your Assistant to search for some movie or tv show, you just:
 
 ## IFTTT ##
