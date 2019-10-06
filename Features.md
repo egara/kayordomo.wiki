@@ -7,6 +7,6 @@ For using this feature, you need to install [Alfa addon](https://github.com/alfa
 ### Search films and TV shows ### 
 You can search anything sending a request to Kayordomo using the action **alfaSearch** and the attribute **terms** like this:
 
-    http://mypublicip:8083/alfaSearch?terms=Naruto
+    http://kodiAndKayordomoIP:kayordomoPort/alfaSearch?terms=Naruto
 
 
